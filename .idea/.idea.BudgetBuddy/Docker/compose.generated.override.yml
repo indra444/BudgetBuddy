@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  expenseservice:
+    build:
+      context: "/Users/indranildey/Git/BudgetBuddy"
+      dockerfile: "ExpenseService/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net10.0/ExpenseService.dll"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "expenseservice:dev"
+    ports: []
+    volumes:
+    - "/Users/indranildey/Git/BudgetBuddy/ExpenseService:/app:rw"
+    - "/Users/indranildey/Git/BudgetBuddy:/src:rw"
+    - "/Users/indranildey/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"

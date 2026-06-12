@@ -1,0 +1,7 @@
+﻿services:
+  expenseservice:
+    image: expenseservice
+    build:
+      context: .
+      dockerfile: ExpenseService/Dockerfile
+
